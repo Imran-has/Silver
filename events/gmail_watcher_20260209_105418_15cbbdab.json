@@ -1,0 +1,25 @@
+{
+  "event_id": "gmail_watcher_20260209_105418_15cbbdab",
+  "event_type": "email_received",
+  "source": "gmail_watcher",
+  "timestamp": "2026-02-09T10:54:18.344380",
+  "priority": "medium",
+  "data": {
+    "message_id": "19c3bb813f11f61b",
+    "thread_id": "19c3bb813f11f61b",
+    "from": "LinkedIn Job Alerts <jobalerts-noreply@linkedin.com>",
+    "to": "Imran Hassan <imranhassankhanzada@gmail.com>",
+    "cc": "",
+    "subject": "\u201cassistant\u201d: Agay Barho! - Admin Officer - TJ / 1815410 and more",
+    "date": "Sun, 8 Feb 2026 05:27:24 +0000 (UTC)",
+    "body_preview": "Your job alert for assistant in Kar\u0101chi\r\nNew jobs match your preferences.\r\n            \r\nAdmin Officer - TJ / 1815410\r\nAgay Barho!\r\nKar\u0101chi\r\nView job: https://www.linkedin.com/comm/jobs/view/4369787320/?trackingId=1LXa5b6rXu9TLXgKDy%2Bcxg%3D%3D&refId=WoZv1NybLAiz4NW4U6m8Ng%3D%3D&lipi=urn%3Ali%3Apage%3Aemail_email_job_alert_digest_01%3BN%2F%2Bpc7QZRxGmyLl7X2Usag%3D%3D&midToken=AQHK3bGZwaboOQ&midSig=3ICp2jG5P7hc81&trk=eml-email_job_alert_digest_01-primary_job_list-0-jobcard_body_text_1737448634&trkEmail=eml-email_job_alert_digest_01-primary_job_list-0-jobcard_body_text_1737448634-null-e4ee4r~mldax665~pa-null-null&eid=e4ee4r-mldax665-pa&otpToken=MWEwMDFkZTkxMzI4Y2RjNmIzMjQwNGVkNDExZWUyYjY4N2NhZDQ0MjljYTc4NjYxNzljNjAxNjk0YTVjNTVmN2ZmZGNkZmI5NDdiMGIwZGI3Y2ZlZDZmYmMyZWQ2MmNlOTFjZTAzYTEzMWUxOTNjY2UyNGZmYywxLDE%3D\r\n\r\n---------------------------------------------------------\r\n  \r\n\r\n            \r\nContent Writer-AI Enabled\r\nSleekhive Technologies Pvt Ltd\r\nKar\u0101chi\r\n\r\n1 connection\r\nApply with resum",
+    "labels": [
+      "UNREAD",
+      "CATEGORY_UPDATES",
+      "INBOX"
+    ],
+    "snippet": "PKR 35K-PKR 35K / month salary \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f"
+  },
+  "processed": false,
+  "processing_result": null
+}

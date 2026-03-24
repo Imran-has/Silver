@@ -1,0 +1,25 @@
+{
+  "event_id": "gmail_watcher_20260209_105415_7f29f16e",
+  "event_type": "email_received",
+  "source": "gmail_watcher",
+  "timestamp": "2026-02-09T10:54:15.383975",
+  "priority": "medium",
+  "data": {
+    "message_id": "19c40719a4b00d43",
+    "thread_id": "19c40719a4b00d43",
+    "from": "LinkedIn Job Alerts <jobalerts-noreply@linkedin.com>",
+    "to": "Imran Hassan <imranhassankhanzada@gmail.com>",
+    "cc": "",
+    "subject": "\u201cassistant\u201d: TalentPop App - Shopify/ E-Commerce Assistant and more",
+    "date": "Mon, 9 Feb 2026 03:28:15 +0000 (UTC)",
+    "body_preview": "Your job alert for assistant in Kar\u0101chi\r\nNew jobs match your preferences.\r\n            \r\nShopify/ E-Commerce Assistant\r\nTalentPop App\r\nKar\u0101chi\r\nView job: https://www.linkedin.com/comm/jobs/view/4370025254/?trackingId=ezc6wNjyuZIk4FbHh99duQ%3D%3D&refId=5nCl8sspL%2FSjfURE31aM8Q%3D%3D&lipi=urn%3Ali%3Apage%3Aemail_email_job_alert_digest_01%3ByY4NgjKETFqfdUuhtgAgIw%3D%3D&midToken=AQHK3bGZwaboOQ&midSig=2TpaI8sEzMis81&trk=eml-email_job_alert_digest_01-primary_job_list-0-jobcard_body_text_1737448634&trkEmail=eml-email_job_alert_digest_01-primary_job_list-0-jobcard_body_text_1737448634-null-e4ee4r~mlem2pht~o1-null-null&eid=e4ee4r-mlem2pht-o1&otpToken=MWEwMDFkZTkxMzI4Y2RjNmIzMjQwNGVkNDExZWUxYjQ4OGM4ZDk0NDlhYWI4YTYxNzljNjAxNjk0YTVjNTVmN2ZmZGNkZmExNTZmNGIxODY0MmIwZDVjOWZiOTJhMTQyMzZhN2NlYWUxOWQxNzE3NGZkOTU2NCwxLDE%3D\r\n\r\n---------------------------------------------------------\r\n  \r\n\r\n            \r\nData Entry Executive\r\nDigiTechIO\r\nKarachi Division\r\n\r\n2 school alumni\r\nApply with resume & profile\r\nV",
+    "labels": [
+      "UNREAD",
+      "CATEGORY_UPDATES",
+      "INBOX"
+    ],
+    "snippet": "TalentPop App Shopify/ E-Commerce Assistant: Join TalentPop App as a Shopify / E-Commerce\u2026 \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f"
+  },
+  "processed": false,
+  "processing_result": null
+}

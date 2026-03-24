@@ -1,0 +1,25 @@
+{
+  "event_id": "gmail_watcher_20260209_105417_666868dc",
+  "event_type": "email_received",
+  "source": "gmail_watcher",
+  "timestamp": "2026-02-09T10:54:17.358082",
+  "priority": "medium",
+  "data": {
+    "message_id": "19c3c93cc9d8d09e",
+    "thread_id": "19c3c93cc9d8d09e",
+    "from": "LinkedIn <messages-noreply@linkedin.com>",
+    "to": "Imran Hassan <imranhassankhanzada@gmail.com>",
+    "cc": "",
+    "subject": "Azmat Sakhawat and 7 others commented on your post.",
+    "date": "Sun, 8 Feb 2026 09:27:24 +0000 (UTC)",
+    "body_preview": "Azmat Sakhawat and 7 others commented on your post.\r\n\r\n\u201c\r\nGreat work, Imran! \ud83d\ude80\r\nDeploying on Google Cloud is a big milestone love the learnings you shared. Debugging + patience always pays off.\ud83d\udd25\u201d\r\n\r\nPhase 5 \u2013 Google Cloud Deployment \ud83d\ude80\r\n\r\nFinally Phase 5 complete \ud83c\udfaf\r\nProject ko Google Cloud par successfully deploy kar diya\u2026\r\nView: https://www.linkedin.com/comm/feed/update/urn%3Ali%3Aactivity%3A7424331320211738625?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7424331320211738625%2C7424441518528217088%29&dashCommentUrn=urn%3Ali%3Afsd%5Fcomment%3A%287424441518528217088%2Curn%3Ali%3Aactivity%3A7424331320211738625%29&lipi=urn%3Ali%3Apage%3Aemail_email_notification_single_commented_on_your_update_01%3BrXmVVPeORgWI2GgNQSR6HA%3D%3D&midToken=AQHK3bGZwaboOQ&midSig=3SitPDgn-Ths81&trk=eml-email_notification_single_commented_on_your_update_01-null-0-1ep~content~text&trkEmail=eml-email_notification_single_commented_on_your_update_01-null-0-1ep~content~text-null-e4ee4r~mldjhtc7~us-null-null&eid=e4ee4r-",
+    "labels": [
+      "UNREAD",
+      "CATEGORY_SOCIAL",
+      "INBOX"
+    ],
+    "snippet": "Azmat Sakhawat and 7 others commented on your post. \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f"
+  },
+  "processed": false,
+  "processing_result": null
+}

@@ -1,0 +1,25 @@
+{
+  "event_id": "gmail_watcher_20260209_105420_4bcf8c5a",
+  "event_type": "email_received",
+  "source": "gmail_watcher",
+  "timestamp": "2026-02-09T10:54:20.484428",
+  "priority": "medium",
+  "data": {
+    "message_id": "19c3b0c82859f76e",
+    "thread_id": "19c3b0c82859f76e",
+    "from": "Medium Daily Digest <noreply@medium.com>",
+    "to": "imranhassankhanzada@gmail.com",
+    "cc": "",
+    "subject": "I mastered the Claude Code workflow | Ashley Ha",
+    "date": "Sun, 08 Feb 2026 02:20:00 +0000 (UTC)",
+    "body_preview": "Stories for Imranhassan \r\n@imranhassankhanzada (https://medium.com/@imranhassankhanzada?source=email-098139efda6a-1770503220399-digest.reader-------------------------1a07ffdb_f07e_47c5_b27d_3a6bddf3789f)\r\n\u00b7Become a member (https://medium.com/plans?source=email-098139efda6a-1770503220399-digest.reader-------------------------1a07ffdb_f07e_47c5_b27d_3a6bddf3789f)\r\n\r\nToday's highlights\r\n\r\nAshley Ha (https://medium.com/@ashleyha?source=email-098139efda6a-1770503220399-digest.reader--145d25e502cf----0-98------------------1a07ffdb_f07e_47c5_b27d_3a6bddf3789f-1)\r\n\r\nI mastered the Claude Code workflow\r\nYou \ud83e\udd1d Claude Code\r\n\r\n11 min read\r\n1.7K\r\n27\r\n\r\nAgent Native (https://medium.com/@agentnativedev?source=email-098139efda6a-1770503220399-digest.reader--2cb6c7f92c58----1-109------------------1a07ffdb_f07e_47c5_b27d_3a6bddf3789f-1)\r\n\r\nPersistent Memory for Claude Code: \"Never Lose Context\" Setup Guide\r\nBefore we start, it's hard to ignore how much momentum\u2026\r\n\r\n8 min read\r\n44\r\n5\r\n\r\nMinervee (https:/",
+    "labels": [
+      "UNREAD",
+      "CATEGORY_UPDATES",
+      "INBOX"
+    ],
+    "snippet": "Imranhassan Stories for Imranhassan @imranhassankhanzada\u00b7Become a member Medium daily digest Today&#39;s highlights Ashley Ha Ashley Ha I mastered the Claude Code workflow I mastered the Claude Code"
+  },
+  "processed": false,
+  "processing_result": null
+}

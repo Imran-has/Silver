@@ -1,0 +1,25 @@
+{
+  "event_id": "gmail_watcher_20260209_105421_258895d3",
+  "event_type": "email_received",
+  "source": "gmail_watcher",
+  "timestamp": "2026-02-09T10:54:21.105389",
+  "priority": "medium",
+  "data": {
+    "message_id": "19c3a00acd2c1ccd",
+    "thread_id": "19c3a00acd2c1ccd",
+    "from": "Muhammad Bilal Khan <invitations@linkedin.com>",
+    "to": "Imran Hassan <imranhassankhanzada@gmail.com>",
+    "cc": "",
+    "subject": "I want to connect",
+    "date": "Sat, 7 Feb 2026 21:27:24 +0000 (UTC)",
+    "body_preview": "Muhammad Bilal is waiting for your response\r\n        \r\nHi Imran, I\u2019d like to join your professional network\r\n\r\nMuhammad Bilal Khan\r\nFront-end Web Developer | AI Automation Website Creator | Learning AI at Governor\u2019s House | Passionate About Building Smart, Interactive Websites\r\nKarachi South District\r\n3 connections in common\r\nSee all connections in common:https://www.linkedin.com/comm/search/results/people/?facetNetwork=%5B%22F%22%5D&facetConnectionOf=%5B%22ADoAAEyjpUUBdGZIDU7a3pMmRVejdBfJ5p9pOWg%22%5D&origin=SHARED_CONNECTIONS_CANNED_SEARCH&lipi=urn%3Ali%3Apage%3Aemail_email_m2m_invite_single_01%3B18p2GS%2BZSU2kXvNWGyyKHQ%3D%3D&midToken=AQHK3bGZwaboOQ&midSig=282isR94vDgI81&trk=eml-email_m2m_invite_single_01-connections~in~common~text-0-view~connections&trkEmail=eml-email_m2m_invite_single_01-connections~in~common~text-0-view~connections-null-e4ee4r~mlctrw0i~ok-null-null&eid=e4ee4r-mlctrw0i-ok&otpToken=MWEwMDFkZTkxMzI4Y2RjNmIzMjQwNGVkNDExZWUzYmQ4NmM4ZDQ0MjljYTc4NjYxNzljNjAxNjk0YTVjNTVm",
+    "labels": [
+      "UNREAD",
+      "CATEGORY_SOCIAL",
+      "INBOX"
+    ],
+    "snippet": "Muhammad Bilal is waiting for your response \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f"
+  },
+  "processed": false,
+  "processing_result": null
+}

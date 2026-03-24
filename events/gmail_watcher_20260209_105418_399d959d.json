@@ -1,0 +1,25 @@
+{
+  "event_id": "gmail_watcher_20260209_105418_399d959d",
+  "event_type": "email_received",
+  "source": "gmail_watcher",
+  "timestamp": "2026-02-09T10:54:18.237397",
+  "priority": "medium",
+  "data": {
+    "message_id": "19c3dab21bdda3bd",
+    "thread_id": "19c3dab21bdda3bd",
+    "from": "LinkedIn <notifications-noreply@linkedin.com>",
+    "to": "Imran Hassan <imranhassankhanzada@gmail.com>",
+    "cc": "",
+    "subject": "You have 2 new invitations",
+    "date": "Sun, 8 Feb 2026 14:32:24 +0000 (UTC)",
+    "body_preview": "You have 2 new invitations\r\nView invitations:https://www.linkedin.com/comm/mynetwork/?lipi=urn%3Ali%3Apage%3Aemail_email_notification_digest_01%3B2Dk4XOnRQaOl8q63bIc5%2Fg%3D%3D&midToken=AQHK3bGZwaboOQ&midSig=0DIC7yGGPEhI81&trk=eml-email_notification_digest_01-notification_card_MY_NETWORK-0-null&trkEmail=eml-email_notification_digest_01-notification_card_MY_NETWORK-0-null-null-e4ee4r~mldue1rv~uu-null-null&eid=e4ee4r-mldue1rv-uu&otpToken=MWEwMDFkZTkxMzI4Y2RjNmIzMjQwNGVkNDExZWUyYjI4ZWNmZDQ0MjlmYTg4NzYxNzljNjAxNjk0YTVjNTVmN2ZmZGNkZmI5NDdmMGJkZWI1NTgyZWZjOWFlYjQ0NjQ3MWIwNzlkYjc3YTFhZmMwZGU2NTFmOCwxLDE%3D\r\n  \r\nAli Jawwad and Hafiz Huzaifa Bin Waqas reacted to a post: \r\nHonored to have participated in FEMHACK-2026 (Hackathon) under the Saylani Mass Training Programme and to receive a Certificate of Participation \ud83c\udfc5\ud83d\udcdc\r\n\r\nThe 6-hour hackathon was a powerful learning experience that enhanced problem-solving skills, encouraged teamwork, and sparked innovative thinking \ud83d\udca1\ud83e\udd1d\u2699\ufe0f\r\nBeing part of an initiat",
+    "labels": [
+      "UNREAD",
+      "CATEGORY_SOCIAL",
+      "INBOX"
+    ],
+    "snippet": "You have 2 new invitations \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f"
+  },
+  "processed": false,
+  "processing_result": null
+}

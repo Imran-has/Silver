@@ -1,0 +1,25 @@
+{
+  "event_id": "gmail_watcher_20260209_105417_fac7ede3",
+  "event_type": "email_received",
+  "source": "gmail_watcher",
+  "timestamp": "2026-02-09T10:54:17.367969",
+  "priority": "medium",
+  "data": {
+    "message_id": "19c3dff4eea9cc03",
+    "thread_id": "19c3dff4eea9cc03",
+    "from": "Team DigitalOcean <team@info.digitalocean.com>",
+    "to": "imranhassankhanzada@gmail.com",
+    "cc": "",
+    "subject": "[Learn to swim] Part 1 of 5: Cloud fundamentals",
+    "date": "Sun, 8 Feb 2026 10:04:24 -0600 (CST)",
+    "body_preview": "\r\n\r\n\r\nDo you want to learn more technical skills but don\u2019t know where to start? Explore our range of beginner-friendly tutorials to build your skills and launch your next project.\r\n\r\nAre you already a cloud expert? [Click here](https://anchor.digitalocean.com/exit-educational-series.html) to skip this 5-part cloud fundamentals series.\r\n\r\n[Check out our general introduction to cloud computing](https://www.digitalocean.com/community/tutorials/a-general-introduction-to-cloud-computing)\r\n\r\nIn this intro to cloud computing, readers will learn about a wide variety of topics related to cloud computing, including the command line, Linux operating systems, open-source software development, setting up servers and stacks, using version control, security best practices, and the basics of the Domain Name System.\r\n\r\nHelpful Developer & Cloud Tutorials\r\n\r\n- [A Linux Command Line Primer](https://www.digitalocean.com/community/tutorials/a-linux-command-line-primer)\r\nThe command-line interface is a powe",
+    "labels": [
+      "UNREAD",
+      "CATEGORY_UPDATES",
+      "INBOX"
+    ],
+    "snippet": "\ufeff. \u200d\u034f \u034f \u200d\u034f \u034f \u200d\u034f \u034f \u200d\u034f \u034f \u200d\u034f \u034f \u200d\u034f \u034f \u200d\u034f \u034f \u200d\u034f \u034f \u200d\u034f \u034f \u200d\u034f \u034f \u200d\u034f \u034f \u200d\u034f \u034f \u200d\u034f \u034f \u200d\u034f \u034f \u200d\u034f \u034f \u200d\u034f \u034f \u200d\u034f \u034f \u200d\u034f \u034f \u200d\u034f \u034f \u200d\u034f \u034f \u200d\u034f \u034f \u200d\u034f \u034f \u200d\u034f \u034f \u200d\u034f \u034f \u200d\u034f \u034f \u200d\u034f \u034f \u200d\u034f \u034f \u200d\u034f \u034f \u200d\u034f \u034f \u200d\u034f \u034f \u200d\u034f \u034f \u200d\u034f \u034f \u200d\u034f \u034f \u200d\u034f \u034f \u200d\u034f \u034f \u200d\u034f \u034f \u200d\u034f \u034f \u200d\u034f \u034f \u200d\u034f \u034f \u034f\u200c"
+  },
+  "processed": false,
+  "processing_result": null
+}

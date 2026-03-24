@@ -1,0 +1,10 @@
+[
+  {
+    "timestamp": "2026-02-08T03:15:03.052135",
+    "agent": "gmail_watcher",
+    "action": "check_emails_failed",
+    "details": {
+      "error": "Google API client libraries not installed. Run: pip install google-auth-oauthlib google-api-python-client"
+    }
+  }
+]

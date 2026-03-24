@@ -1,0 +1,15 @@
+# Silver Tier Dependencies
+
+# Core
+anthropic>=0.18.0
+
+# Google APIs (Gmail)
+google-auth>=2.0.0
+google-auth-oauthlib>=1.0.0
+google-api-python-client>=2.0.0
+
+# HTTP Requests (LinkedIn, WhatsApp)
+requests>=2.28.0
+
+# Async support
+aiohttp>=3.8.0

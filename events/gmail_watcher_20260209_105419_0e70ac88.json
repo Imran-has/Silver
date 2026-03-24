@@ -1,0 +1,25 @@
+{
+  "event_id": "gmail_watcher_20260209_105419_0e70ac88",
+  "event_type": "email_received",
+  "source": "gmail_watcher",
+  "timestamp": "2026-02-09T10:54:19.982605",
+  "priority": "medium",
+  "data": {
+    "message_id": "19c3b4a5816fcc9f",
+    "thread_id": "19c3b4a5816fcc9f",
+    "from": "LinkedIn Job Alerts <jobalerts-noreply@linkedin.com>",
+    "to": "Imran Hassan <imranhassankhanzada@gmail.com>",
+    "cc": "",
+    "subject": "Luxe Home Consultant at Upwork - Actively recruiting",
+    "date": "Sun, 8 Feb 2026 03:27:31 +0000 (UTC)",
+    "body_preview": "Your job alert for Upwork\r\n2 new jobs match your preferences.\r\n            \r\nLuxe Home Consultant\r\nUpwork\r\nNiseko\r\n\r\nThis company is actively hiring\r\nApply with resume & profile\r\nView job: https://www.linkedin.com/comm/jobs/view/4361440401/?trackingId=gzh%2FdFxqdjesd4GoOOUDlw%3D%3D&refId=vAYPi8%2Fko7WJx4MDf%2F1yng%3D%3D&lipi=urn%3Ali%3Apage%3Aemail_email_job_alert_digest_01%3BIFSsRvdrQjOvUMy%2B19adIA%3D%3D&midToken=AQHK3bGZwaboOQ&midSig=1T_zK6pBRfhc81&trk=eml-email_job_alert_digest_01-primary_job_list-0-jobcard_body_text_1366708603&trkEmail=eml-email_job_alert_digest_01-primary_job_list-0-jobcard_body_text_1366708603-null-e4ee4r~mld6muuk~ln-null-null&eid=e4ee4r-mld6muuk-ln&otpToken=MWEwMDFkZTkxMzI4Y2RjNmIzMjQwNGVkNDExZWUyYjY4ZWNjZDU0MDk4YWU4NzYxNzljNjAxNjk0YTVjNTVmN2ZmZGNkZjhiNjllMmYwYzE1YmY5ZWI0NDI1OTliZDE0ZWQ1MTUxNGRlNjBlMzMyMDEwYjNjMiwxLDE%3D\r\n\r\n---------------------------------------------------------\r\n  \r\n\r\n            \r\nFP&A Manager, R&D\r\nUpwork\r\nToronto, ON\r\n\r\nThis company is ac",
+    "labels": [
+      "UNREAD",
+      "CATEGORY_UPDATES",
+      "INBOX"
+    ],
+    "snippet": "On site \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f"
+  },
+  "processed": false,
+  "processing_result": null
+}

@@ -1,0 +1,25 @@
+{
+  "event_id": "gmail_watcher_20260209_105423_713db01a",
+  "event_type": "email_received",
+  "source": "gmail_watcher",
+  "timestamp": "2026-02-09T10:54:23.390219",
+  "priority": "medium",
+  "data": {
+    "message_id": "19c373200c6349b8",
+    "thread_id": "19c373200c6349b8",
+    "from": "Indeed <alert@indeed.com>",
+    "to": "<imranhassankhanzada@gmail.com>",
+    "cc": "",
+    "subject": "Discord Moderator at LoneWolf and 29 more Online Jobs jobs for you!",
+    "date": "Sat, 07 Feb 2026 08:22:29 +0000",
+    "body_preview": "Indeed Job Alert\n30 new Online Jobs jobs\n\nJobs 1-22 of 30 new jobs\nSee matching results on Indeed: https://pk.indeed.com/jobs?q=Online+Jobs&hl=en&from=ja&radius=25&alid=5f2ffe6d4868571805607ac6&tmtk=1jgrj3v5hj2h9800&utm_campaign=job_alerts&utm_medium=email&utm_source=jobseeker_emails&of=1&fr=t\n\n\nDiscord Moderator\nLoneWolf - Pakistan\nRs 8,000 - Rs 10,000 a month\nEasily apply\nMonitor and moderate the Lonewolf Discord server. Respond to member messages, questions, and concerns professionally and promptly.\n2 days ago\nhttps://pk.indeed.com/rc/clk/dl?jk=61904ece90c252f0&from=ja&qd=RnZhMybXSk4M3QtTVGXWoaaPKG9PVAVkMWZ882cphhaJBCGeDz3Uw5sXAiH6QxA_4n0IMbzV9WdtulARcDKFeQ&rd=AbLHrm6GRQMtYBMzyEs2L1_MKnaSAFGAsD6kfERFt3g&tk=1jgrj3v5hj2h9800&alid=5f2ffe6d4868571805607ac6&bb=jTLmzlvnT6a70toQqsvOrnJRAMLFuCzbi9SmW9Q9K8XpU8khAgAgq1klq_3gmrU-VazKqkY1O5iYjl83pfpCDrkmhoAJt6S0QL7fvTh1eqDusndpm2Nr6mutRo4DbSUSJIF2ELPLDIrrLzvm-EC2rA%3D%3D&g1tAS=true\n\nCOMPANY AMBASSADOR\nsurgicare Hospital Lahore - Pakistan\nRs 100",
+    "labels": [
+      "UNREAD",
+      "CATEGORY_UPDATES",
+      "INBOX"
+    ],
+    "snippet": "WebNike, Increase Rev, and Online Quran Tutors have new jobs. \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c"
+  },
+  "processed": false,
+  "processing_result": null
+}

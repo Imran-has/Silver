@@ -1,0 +1,26 @@
+{
+  "event_id": "gmail_watcher_20260209_105414_41d48d0a",
+  "event_type": "email_received",
+  "source": "gmail_watcher",
+  "timestamp": "2026-02-09T10:54:14.646589",
+  "priority": "medium",
+  "data": {
+    "message_id": "19c408ea945736df",
+    "thread_id": "19c408ea945736df",
+    "from": "\"Freelancer.com\" <noreply@notifications.freelancer.com>",
+    "to": "imranhassankhanzada@gmail.com",
+    "cc": "",
+    "subject": "Imran, these PHP, Website Design, and HTML projects might interest you",
+    "date": "Sun, 08 Feb 2026 23:00:16 -0500",
+    "body_preview": "\r\n\r\n(https://www.freelancer.com/)\r\n\r\nHi Imran,\r\n\r\nHere are the latest projects matching your skills. Updating your profile and skills can make these recommendations even more relevant for you.\r\n\r\n========\r\nProjects\r\n========\r\n\r\nwww.System.io features added Screen-Share Setup Coach\r\nUrgent\r\nBudget: $15 - $25 USD/hr\r\nSkills: Affiliate Marketing, Digital Marketing, Email Marketing, HTML, JavaScript, PHP, Technical Support, Website Design, Website Development, Zoom\r\nDescription:\r\nI run [login to view URL] At 71, I\u2019m perfectly comfortable with ideas and content but I need a seasoned [login to view URL] pro who can jump on live screen-share sessions with me (Zoom, Meet, or similar) and walk through each step ...\r\n/projects/affiliate-marketing/www-System-features-added-Screen.html?utm_campaign=latest_project_contest&utm_medium=email_notification&utm_source=project_url&utm_content=plain&ttref=Project_LPCNplain\r\n\r\nPrinting garment website\r\nBudget: $1774 - $3547 USD\r\nSkills: B2B Marketing, eComm",
+    "labels": [
+      "UNREAD",
+      "IMPORTANT",
+      "CATEGORY_UPDATES",
+      "INBOX"
+    ],
+    "snippet": "Hi Imran, Here are the latest projects matching your skills: PROJECT DESCRIPTION BUDGET www.System.io features added Screen-Share Setup Coach Urgent I run [login to view URL] At 71, I&#39;m perfectly"
+  },
+  "processed": false,
+  "processing_result": null
+}

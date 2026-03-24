@@ -1,0 +1,25 @@
+{
+  "event_id": "gmail_watcher_20260209_105417_3011100a",
+  "event_type": "email_received",
+  "source": "gmail_watcher",
+  "timestamp": "2026-02-09T10:54:17.791437",
+  "priority": "medium",
+  "data": {
+    "message_id": "19c3bd9d2034bedc",
+    "thread_id": "19c3bd9d2034bedc",
+    "from": "TikTok <notification@service.tiktok.com>",
+    "to": "imranhassankhanzada@gmail.com",
+    "cc": "",
+    "subject": "Mor\ud83d\ude25\ud83d\ude25\ud83d\udc94\ud83d\ude4fJan liked your post",
+    "date": "Sun, 08 Feb 2026 06:04:16 +0000 (UTC)",
+    "body_preview": "<html xmlns=\"http://www.w3.org/1999/xhtml\"><head><meta http-equiv=\"Content-Type\" content=\"text/html; charset=utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"/><meta content=\"text/html; charset=utf-8\" http-equiv=\"Content-Type\"/><meta content=\"width=device-width, initial-scale=1.0\" name=\"viewport\"/><meta content=\"IE=edge\" http-equiv=\"X-UA-Compatible\"/><meta name=\"x-apple-disable-message-reformatting\"/><meta content=\"light dark\" name=\"color-scheme\"/><meta content=\"light dark\" name=\"supported-color-schemes\"/><style type=\"text/css\">\r\n              u + .body .blend-wrapper {\r\n                background-color: #161616 !important;\r\n                background-image: linear-gradient(#161616, #161616) !important;\r\n              }\r\n\r\n              u + .body .blend-container {\r\n                background-color: #ff3459 !important;\r\n                background-image: linear-gradient(#ff3459, #ff3459) !important;\r\n              }\r\n\r\n              u + .body .emailx-gmail-bl",
+    "labels": [
+      "UNREAD",
+      "CATEGORY_UPDATES",
+      "INBOX"
+    ],
+    "snippet": "You have 1 new like \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c"
+  },
+  "processed": false,
+  "processing_result": null
+}

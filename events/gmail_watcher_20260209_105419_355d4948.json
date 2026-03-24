@@ -1,0 +1,25 @@
+{
+  "event_id": "gmail_watcher_20260209_105419_355d4948",
+  "event_type": "email_received",
+  "source": "gmail_watcher",
+  "timestamp": "2026-02-09T10:54:19.125285",
+  "priority": "medium",
+  "data": {
+    "message_id": "19c3d01aaf7ab0f4",
+    "thread_id": "19c3d01aaf7ab0f4",
+    "from": "\"Engr. Haris\" <invitations@linkedin.com>",
+    "to": "Imran Hassan <imranhassankhanzada@gmail.com>",
+    "cc": "",
+    "subject": "I just requested to connect",
+    "date": "Sun, 8 Feb 2026 11:27:25 +0000 (UTC)",
+    "body_preview": "Engr. is waiting for your response\r\n        \r\nHi Imran, I\u2019d like to join your professional network\r\n\r\nEngr. Haris\r\nJunior Software Engineer | \u2022Data Analyst \u2022Data Engr \u2022Data Scientist \u2022Network Engr \u2022Ethical Hacker \u2022Ml Engr \u2022AI Engr \u2022Web & App Developer|\r\nKarachi Central District\r\n214 connections in common\r\nSee all connections in common:https://www.linkedin.com/comm/search/results/people/?facetNetwork=%5B%22F%22%5D&facetConnectionOf=%5B%22ADoAAEvgukUBreLSw-D4pG4yi_ijWNqX-dLWZCo%22%5D&origin=SHARED_CONNECTIONS_CANNED_SEARCH&lipi=urn%3Ali%3Apage%3Aemail_email_m2m_invite_single_01%3BiBSgEpi1T6qJu1PpcOUJeQ%3D%3D&midToken=AQHK3bGZwaboOQ&midSig=34RYPNehwLhI81&trk=eml-email_m2m_invite_single_01-connections~in~common~text-0-view~connections&trkEmail=eml-email_m2m_invite_single_01-connections~in~common~text-0-view~connections-null-e4ee4r~mldns5fr~eq-null-null&eid=e4ee4r-mldns5fr-eq&otpToken=MWEwMDFkZTkxMzI4Y2RjNmIzMjQwNGVkNDExZWUyYjE4ZmNlZDQ0NTlhYTg4ODYxNzljNjAxNjk0YTVjNTVmN2ZmZGNkZmI3NzdjY2UzZGU",
+    "labels": [
+      "UNREAD",
+      "CATEGORY_SOCIAL",
+      "INBOX"
+    ],
+    "snippet": "Engr. is waiting for your response \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f"
+  },
+  "processed": false,
+  "processing_result": null
+}

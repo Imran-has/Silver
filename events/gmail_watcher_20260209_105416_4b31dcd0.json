@@ -1,0 +1,25 @@
+{
+  "event_id": "gmail_watcher_20260209_105416_4b31dcd0",
+  "event_type": "email_received",
+  "source": "gmail_watcher",
+  "timestamp": "2026-02-09T10:54:16.323313",
+  "priority": "medium",
+  "data": {
+    "message_id": "19c3fafd1c9eea8b",
+    "thread_id": "19c3fafd1c9eea8b",
+    "from": "Riley Martin via LinkedIn <messaging-digest-noreply@linkedin.com>",
+    "to": "Imran Hassan <imranhassankhanzada@gmail.com>",
+    "cc": "",
+    "subject": "Riley just messaged you",
+    "date": "Sun, 8 Feb 2026 23:56:49 +0000 (UTC)",
+    "body_preview": "You have 1 new message\r\n\r\n.....................................\r\n\r\nRiley Martin (Helping Professionals Shape Strong Careers Through\u2026)\r\n(https://pk.linkedin.com/in/riley-martin-50b684393)\r\n\r\nView message: https://www.linkedin.com/comm/messaging/thread/2-NTE4OTExN2YtM2M0YS00MGUyLWE4MTgtZDBlNWYxYjQ2NzhjXzEwMA==?lipi=urn%3Ali%3Apage%3Aemail_email_member_message_v2%3BMiNWTsm3SdivmL34RiS%2FrQ%3D%3D&midToken=AQHK3bGZwaboOQ&midSig=3HmdsvE8Ysis81&trk=eml-email_member_message_v2-one_to_one_single_thread_text-0-reply_to_sender&trkEmail=eml-email_member_message_v2-one_to_one_single_thread_text-0-reply_to_sender-null-e4ee4r~mleejwrr~7j-null-null&eid=e4ee4r-mleejwrr-7j&otpToken=MWEwMDFkZTkxMzI4Y2RjNmIzMjQwNGVkNDExZWUyYmQ4YWNlZDA0ODlhYTg4YTYxNzljNjAxNjk0YTVjNTVmN2ZmZGNkZmFiNWJiMGUyYzk1Mjg3ZGZiYWNiZDNjN2Q3YmJlZjc0NGM5MzhkOWM4MjE2MTI3ZiwxLDE%3D\r\n  \r\n  \r\n\r\n.....................................\r\n}\r\n      \r\n\r\n----------------------------------------\r\n\r\nThis email was intended for Imran Hassan (Full-Stack ",
+    "labels": [
+      "UNREAD",
+      "CATEGORY_UPDATES",
+      "INBOX"
+    ],
+    "snippet": "1 new message awaits your response \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f"
+  },
+  "processed": false,
+  "processing_result": null
+}

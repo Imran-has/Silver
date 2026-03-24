@@ -1,0 +1,25 @@
+{
+  "event_id": "gmail_watcher_20260209_105417_2d8a81e3",
+  "event_type": "email_received",
+  "source": "gmail_watcher",
+  "timestamp": "2026-02-09T10:54:17.794399",
+  "priority": "medium",
+  "data": {
+    "message_id": "19c3df9ca4d5dcf5",
+    "thread_id": "19c3df9ca4d5dcf5",
+    "from": "Indeed <donotreply@match.indeed.com>",
+    "to": "<imranhassankhanzada@gmail.com>",
+    "cc": "",
+    "subject": "Senior Full-Stack Engineer / Architect at Bhayani Securities Pvt. Ltd. in Karachi and 1 more new job",
+    "date": "Sun, 08 Feb 2026 15:58:26 +0000",
+    "body_preview": "Hi Imran,  It looks like your background could be a match for this Senior Full-Stack Engineer / Architect role. Please submit a quick application if you have any interest or explore more jobs below. \nJobs are based on your preferences, profile and activity on Indeed &sup1;\n\nSenior Full-Stack Engineer / Architect\nBhayani Securities Pvt. Ltd. - Karachi\nFrom Rs 300,000 a month\nEasily apply\nDefine and maintain clean API contracts between applications and the OMS / market-data systems, working with the existing FIX/OMS development team.\n\nhttps://pk.indeed.com/pagead/clk/dl?from=jobi2a_multijob-en-PK_email&jrtk=5-cmh1-1-1jguvjhfmperi804-60856277d708378a&mo=r&ad=-6NYlbfkN0C7fSRyWQy8giZGZwtcvlKAvKBtmWFfSySLk3DqCs_-svEVFdeZNHI2omHm3IJ1e2UN6l0Xn-RVs1rnY5YbF_UB0v59sGruE3xSwHtgMUCZxrOo5ekXrq2RWPIIXR6q3V247dK3N-ThWrjSBaT-2KZM6ayXBOhtxdsv592fSEIhDnBJue1Dm75mQi1UuBA92-pYdopjL1VH-eE5bqoD03RbNvgxEG7AgI9of3eftuKJ02K53HPClu4YM0Xoqo8_jqFAM2Y4ZrXvPijJXNHoTrDPl7P-nrGuW_7JpBs_i3nfJz0jxZaj-S1Gmz_kZs7uBsoKys-u",
+    "labels": [
+      "UNREAD",
+      "CATEGORY_UPDATES",
+      "INBOX"
+    ],
+    "snippet": "Hi Imran, It looks like your background could be a match for this Senior Full-Stack Engineer / Architect role. Please submit a quick application if you have any interest or explore more jobs below. \u200c \u200c"
+  },
+  "processed": false,
+  "processing_result": null
+}

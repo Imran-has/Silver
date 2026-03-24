@@ -1,0 +1,25 @@
+{
+  "event_id": "gmail_watcher_20260209_105418_0a45319a",
+  "event_type": "email_received",
+  "source": "gmail_watcher",
+  "timestamp": "2026-02-09T10:54:18.645334",
+  "priority": "medium",
+  "data": {
+    "message_id": "19c3d6f8707e7e77",
+    "thread_id": "19c3d6f8707e7e77",
+    "from": "LinkedIn <messages-noreply@linkedin.com>",
+    "to": "Imran Hassan <imranhassankhanzada@gmail.com>",
+    "cc": "",
+    "subject": "Nargis Furqan replied to your comment.",
+    "date": "Sun, 8 Feb 2026 13:27:24 +0000 (UTC)",
+    "body_preview": "Nargis Furqan replied to your comment.\r\n\r\n\u201cThank you\u201d\r\n\r\nAlhamdulillah!\r\n\r\nI\u2019m thrilled to share that I\u2019ve successfully passed the (945) Marketing Insurance Products & Services paper \ud83c\udf89\r\nThis marks another important step toward achieving\u2026\r\n\r\n12 reactions~9 comments\r\n\r\nJoin the conversation https://www.linkedin.com/feed/update/urn%3Ali%3Aactivity%3A7425417368891314177?commentUrn=urn%3Ali%3Acomment%3A%28ugcPost%3A7425417367612088320%2C7425426262384328704%29&dashCommentUrn=urn%3Ali%3Afsd%5Fcomment%3A%287425426262384328704%2Curn%3Ali%3AugcPost%3A7425417367612088320%29&replyUrn=urn%3Ali%3Acomment%3A%28ugcPost%3A7425417367612088320%2C7425436318836543489%29&dashReplyUrn=urn%3Ali%3Afsd%5Fcomment%3A%287425436318836543489%2Curn%3Ali%3AugcPost%3A7425417367612088320%29\r\n\r\n\r\n\r\n----------------------------------------\r\n\r\nThis email was intended for Imran Hassan (Full-Stack Web Developer | Python & Streamlit | WordPress Expert | AI Chatbot Enthusiast | SEO & Graphic Design | Freelancer)\r\nLearn why we ",
+    "labels": [
+      "UNREAD",
+      "CATEGORY_SOCIAL",
+      "INBOX"
+    ],
+    "snippet": "Nargis Furqan replied to your comment. \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f"
+  },
+  "processed": false,
+  "processing_result": null
+}

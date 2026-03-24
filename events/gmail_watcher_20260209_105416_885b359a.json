@@ -1,0 +1,25 @@
+{
+  "event_id": "gmail_watcher_20260209_105416_885b359a",
+  "event_type": "email_received",
+  "source": "gmail_watcher",
+  "timestamp": "2026-02-09T10:54:16.767447",
+  "priority": "medium",
+  "data": {
+    "message_id": "19c3efc6b93b965a",
+    "thread_id": "19c3efc6b93b965a",
+    "from": "Neil Patel <np@neilpatel.com>",
+    "to": "User <imranhassankhanzada@gmail.com>",
+    "cc": "",
+    "subject": "Answer Engine Optimization (AEO)",
+    "date": "Sun, 08 Feb 2026 20:40:54 +0000 (UTC)",
+    "body_preview": "We have entered the era of Answer Engine Optimization (AEO).\r\n\r\nThe AI can't recommend what it can't see. You need to position\r\nyour brand as the obvious choice for the AI to recommend.\r\n\r\nThat's why Ubersuggest helps you rank your brand across 40+\r\ndifferent SERP features (\r\nhttps://e22d5796.click.convertkit-mail4.com/0vuvz9dzvnt9h9vk55xs9tv88r855snhn70d/9qhzhnhd48epoxt9/aHR0cHM6Ly9hcHAubmVpbHBhdGVsLmNvbS9lbi9wcmljaW5nLz91dG1fY2FtcGFpZ249dXMtbWt0LWNhbXBhaWducy1tcWwtbW9udGhseS10b29scy1lbWFpbC1uZWlsLWNrJnV0bV9jb250ZW50PXRvb2xzLXByb21vdGlvbmFsJnV0bV9tZWRpdW09ZW1haWwmdXRtX3NvdXJjZT1jb252ZXJ0a2l0LWxpc3QmdXRtX3Rlcm09Y2stZmVicnVhcnktOS0yNg==\r\n) and AI engines.\r\n\r\n(\r\nhttps://e22d5796.click.convertkit-mail4.com/0vuvz9dzvnt9h9vk55xs9tv88r855snhn70d/9qhzhnhd48epoxt9/aHR0cHM6Ly9hcHAubmVpbHBhdGVsLmNvbS9lbi9wcmljaW5nLz91dG1fY2FtcGFpZ249dXMtbWt0LWNhbXBhaWducy1tcWwtbW9udGhseS10b29scy1lbWFpbC1uZWlsLWNrJnV0bV9jb250ZW50PXRvb2xzLXByb21vdGlvbmFsJnV0bV9tZWRpdW09ZW1haWwmdXRtX3NvdXJjZT1jb252ZXJ0a2l0LWxpc3Qmd",
+    "labels": [
+      "UNREAD",
+      "CATEGORY_UPDATES",
+      "INBOX"
+    ],
+    "snippet": "Monitor your brand across 40+ SERP features and AI engines. \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f"
+  },
+  "processed": false,
+  "processing_result": null
+}

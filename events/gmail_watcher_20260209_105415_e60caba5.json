@@ -1,0 +1,25 @@
+{
+  "event_id": "gmail_watcher_20260209_105415_e60caba5",
+  "event_type": "email_received",
+  "source": "gmail_watcher",
+  "timestamp": "2026-02-09T10:54:15.829692",
+  "priority": "medium",
+  "data": {
+    "message_id": "19c4032dd8755900",
+    "thread_id": "19c4032dd8755900",
+    "from": "Medium Daily Digest <noreply@medium.com>",
+    "to": "imranhassankhanzada@gmail.com",
+    "cc": "",
+    "subject": "As a Neuroscientist, I Quit These 5 Morning Habits That Destroy Your Brain | Dr. Patricia Schmidt in Write A Catalyst",
+    "date": "Mon, 09 Feb 2026 02:20:00 +0000 (UTC)",
+    "body_preview": "Stories for Imranhassan \r\n@imranhassankhanzada (https://medium.com/@imranhassankhanzada?source=email-098139efda6a-1770590377782-digest.reader-------------------------dc35bb17_d78a_4eed_a662_59f76f9ce2cd)\r\n\u00b7Become a member (https://medium.com/plans?source=email-098139efda6a-1770590377782-digest.reader-------------------------dc35bb17_d78a_4eed_a662_59f76f9ce2cd)\r\n\r\nToday's highlights\r\n\r\nDr. Patricia Schmidt (https://medium.com/@creatorschmidt?source=email-098139efda6a-1770590377782-digest.reader-84ac01765c52-3efe1f410226----0-109------------------dc35bb17_d78a_4eed_a662_59f76f9ce2cd-1)\r\ninWrite A Catalyst (https://medium.com/write-a-catalyst?source=email-098139efda6a-1770590377782-digest.reader-84ac01765c52-3efe1f410226----0-109------------------dc35bb17_d78a_4eed_a662_59f76f9ce2cd-1)\r\n\r\nAs a Neuroscientist, I Quit These 5 Morning Habits That Destroy Your Brain\r\nMost people do #1 within 10 minutes of waking (and it\u2026\r\n\r\n5 min read\r\n26K\r\n463\r\n\r\nBytefer (https://medium.com/@bytefer?source=",
+    "labels": [
+      "UNREAD",
+      "CATEGORY_UPDATES",
+      "INBOX"
+    ],
+    "snippet": "Imranhassan Stories for Imranhassan @imranhassankhanzada\u00b7Become a member Medium daily digest Today&#39;s highlights Dr. Patricia Schmidt Dr. Patricia SchmidtinWrite A Catalyst As a Neuroscientist, I"
+  },
+  "processed": false,
+  "processing_result": null
+}

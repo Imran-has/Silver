@@ -1,0 +1,230 @@
+[
+  {
+    "timestamp": "2026-02-09T10:45:59.551443",
+    "agent": "gmail_watcher",
+    "action": "check_emails_error",
+    "details": {
+      "error": "<HttpError 403 when requesting https://gmail.googleapis.com/gmail/v1/users/me/messages?q=label%3AINBOX+is%3Aunread&maxResults=20&alt=json returned \"Gmail API has not been used in project 103204269090 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/gmail.googleapis.com/overview?project=103204269090 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry.\". Details: \"[{'message': 'Gmail API has not been used in project 103204269090 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/gmail.googleapis.com/overview?project=103204269090 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry.', 'domain': 'usageLimits', 'reason': 'accessNotConfigured', 'extendedHelp': 'https://console.developers.google.com'}]\">"
+    }
+  },
+  {
+    "timestamp": "2026-02-09T10:54:14.652089",
+    "agent": "gmail_watcher",
+    "action": "email_detected",
+    "details": {
+      "message_id": "19c408ea945736df",
+      "from": "\"Freelancer.com\" <noreply@notifications.freelancer.com>",
+      "subject": "Imran, these PHP, Website Design, and HTML projects might interest you",
+      "priority": "medium"
+    }
+  },
+  {
+    "timestamp": "2026-02-09T10:54:15.390644",
+    "agent": "gmail_watcher",
+    "action": "email_detected",
+    "details": {
+      "message_id": "19c40719a4b00d43",
+      "from": "LinkedIn Job Alerts <jobalerts-noreply@linkedin.com>",
+      "subject": "\u201cassistant\u201d: TalentPop App - Shopify/ E-Commerce Assistant and more",
+      "priority": "medium"
+    }
+  },
+  {
+    "timestamp": "2026-02-09T10:54:15.835980",
+    "agent": "gmail_watcher",
+    "action": "email_detected",
+    "details": {
+      "message_id": "19c4032dd8755900",
+      "from": "Medium Daily Digest <noreply@medium.com>",
+      "subject": "As a Neuroscientist, I Quit These 5 Morning Habits That Destroy Your Brain | Dr. Patricia Schmidt in Write A Catalyst",
+      "priority": "medium"
+    }
+  },
+  {
+    "timestamp": "2026-02-09T10:54:16.330095",
+    "agent": "gmail_watcher",
+    "action": "email_detected",
+    "details": {
+      "message_id": "19c3fafd1c9eea8b",
+      "from": "Riley Martin via LinkedIn <messaging-digest-noreply@linkedin.com>",
+      "subject": "Riley just messaged you",
+      "priority": "medium"
+    }
+  },
+  {
+    "timestamp": "2026-02-09T10:54:16.776570",
+    "agent": "gmail_watcher",
+    "action": "email_detected",
+    "details": {
+      "message_id": "19c3efc6b93b965a",
+      "from": "Neil Patel <np@neilpatel.com>",
+      "subject": "Answer Engine Optimization (AEO)",
+      "priority": "medium"
+    }
+  },
+  {
+    "timestamp": "2026-02-09T10:54:17.380904",
+    "agent": "gmail_watcher",
+    "action": "email_detected",
+    "details": {
+      "message_id": "19c3dff4eea9cc03",
+      "from": "Team DigitalOcean <team@info.digitalocean.com>",
+      "subject": "[Learn to swim] Part 1 of 5: Cloud fundamentals",
+      "priority": "medium"
+    }
+  },
+  {
+    "timestamp": "2026-02-09T10:54:17.799941",
+    "agent": "gmail_watcher",
+    "action": "email_detected",
+    "details": {
+      "message_id": "19c3df9ca4d5dcf5",
+      "from": "Indeed <donotreply@match.indeed.com>",
+      "subject": "Senior Full-Stack Engineer / Architect at Bhayani Securities Pvt. Ltd. in Karachi and 1 more new job",
+      "priority": "medium"
+    }
+  },
+  {
+    "timestamp": "2026-02-09T10:54:18.243655",
+    "agent": "gmail_watcher",
+    "action": "email_detected",
+    "details": {
+      "message_id": "19c3dab21bdda3bd",
+      "from": "LinkedIn <notifications-noreply@linkedin.com>",
+      "subject": "You have 2 new invitations",
+      "priority": "medium"
+    }
+  },
+  {
+    "timestamp": "2026-02-09T10:54:18.658778",
+    "agent": "gmail_watcher",
+    "action": "email_detected",
+    "details": {
+      "message_id": "19c3d6f8707e7e77",
+      "from": "LinkedIn <messages-noreply@linkedin.com>",
+      "subject": "Nargis Furqan replied to your comment.",
+      "priority": "medium"
+    }
+  },
+  {
+    "timestamp": "2026-02-09T10:54:19.132412",
+    "agent": "gmail_watcher",
+    "action": "email_detected",
+    "details": {
+      "message_id": "19c3d01aaf7ab0f4",
+      "from": "\"Engr. Haris\" <invitations@linkedin.com>",
+      "subject": "I just requested to connect",
+      "priority": "medium"
+    }
+  },
+  {
+    "timestamp": "2026-02-09T10:54:17.365385",
+    "agent": "gmail_watcher",
+    "action": "email_detected",
+    "details": {
+      "message_id": "19c3c93cc9d8d09e",
+      "from": "LinkedIn <messages-noreply@linkedin.com>",
+      "subject": "Azmat Sakhawat and 7 others commented on your post.",
+      "priority": "medium"
+    }
+  },
+  {
+    "timestamp": "2026-02-09T10:54:17.797834",
+    "agent": "gmail_watcher",
+    "action": "email_detected",
+    "details": {
+      "message_id": "19c3bd9d2034bedc",
+      "from": "TikTok <notification@service.tiktok.com>",
+      "subject": "Mor\ud83d\ude25\ud83d\ude25\ud83d\udc94\ud83d\ude4fJan liked your post",
+      "priority": "medium"
+    }
+  },
+  {
+    "timestamp": "2026-02-09T10:54:18.350754",
+    "agent": "gmail_watcher",
+    "action": "email_detected",
+    "details": {
+      "message_id": "19c3bb813f11f61b",
+      "from": "LinkedIn Job Alerts <jobalerts-noreply@linkedin.com>",
+      "subject": "\u201cassistant\u201d: Agay Barho! - Admin Officer - TJ / 1815410 and more",
+      "priority": "medium"
+    }
+  },
+  {
+    "timestamp": "2026-02-09T10:54:18.947503",
+    "agent": "gmail_watcher",
+    "action": "email_detected",
+    "details": {
+      "message_id": "19c3b69793e551c9",
+      "from": "\"Freelancer.com\" <noreply@notifications.freelancer.com>",
+      "subject": "Imran, these PHP, Web Development, and HTML projects and contests might interest you",
+      "priority": "medium"
+    }
+  },
+  {
+    "timestamp": "2026-02-09T10:54:19.989972",
+    "agent": "gmail_watcher",
+    "action": "email_detected",
+    "details": {
+      "message_id": "19c3b4a5816fcc9f",
+      "from": "LinkedIn Job Alerts <jobalerts-noreply@linkedin.com>",
+      "subject": "Luxe Home Consultant at Upwork - Actively recruiting",
+      "priority": "medium"
+    }
+  },
+  {
+    "timestamp": "2026-02-09T10:54:20.492901",
+    "agent": "gmail_watcher",
+    "action": "email_detected",
+    "details": {
+      "message_id": "19c3b0c82859f76e",
+      "from": "Medium Daily Digest <noreply@medium.com>",
+      "subject": "I mastered the Claude Code workflow | Ashley Ha",
+      "priority": "medium"
+    }
+  },
+  {
+    "timestamp": "2026-02-09T10:54:21.112313",
+    "agent": "gmail_watcher",
+    "action": "email_detected",
+    "details": {
+      "message_id": "19c3a00acd2c1ccd",
+      "from": "Muhammad Bilal Khan <invitations@linkedin.com>",
+      "subject": "I want to connect",
+      "priority": "medium"
+    }
+  },
+  {
+    "timestamp": "2026-02-09T10:54:21.792513",
+    "agent": "gmail_watcher",
+    "action": "email_detected",
+    "details": {
+      "message_id": "19c39337c1e23783",
+      "from": "Imran Hassan <imranhassankhanzada@gmail.com>",
+      "subject": "",
+      "priority": "medium"
+    }
+  },
+  {
+    "timestamp": "2026-02-09T10:54:22.332542",
+    "agent": "gmail_watcher",
+    "action": "email_detected",
+    "details": {
+      "message_id": "19c37dc466304bc6",
+      "from": "Yasir Majeed Yasir Majeed <invitations@linkedin.com>",
+      "subject": "You have an invitation \u2709\ufe0f",
+      "priority": "medium"
+    }
+  },
+  {
+    "timestamp": "2026-02-09T10:54:23.397230",
+    "agent": "gmail_watcher",
+    "action": "email_detected",
+    "details": {
+      "message_id": "19c373200c6349b8",
+      "from": "Indeed <alert@indeed.com>",
+      "subject": "Discord Moderator at LoneWolf and 29 more Online Jobs jobs for you!",
+      "priority": "medium"
+    }
+  }
+]

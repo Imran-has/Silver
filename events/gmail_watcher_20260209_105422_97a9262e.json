@@ -1,0 +1,25 @@
+{
+  "event_id": "gmail_watcher_20260209_105422_97a9262e",
+  "event_type": "email_received",
+  "source": "gmail_watcher",
+  "timestamp": "2026-02-09T10:54:22.322952",
+  "priority": "medium",
+  "data": {
+    "message_id": "19c37dc466304bc6",
+    "thread_id": "19c37dc466304bc6",
+    "from": "Yasir Majeed Yasir Majeed <invitations@linkedin.com>",
+    "to": "Imran Hassan <imranhassankhanzada@gmail.com>",
+    "cc": "",
+    "subject": "You have an invitation \u2709\ufe0f",
+    "date": "Sat, 7 Feb 2026 11:28:25 +0000 (UTC)",
+    "body_preview": "Yasir Majeed is waiting for your response\r\n        \r\nHi Imran, I\u2019d like to join your professional network\r\n\r\nYasir Majeed Yasir Majeed\r\nStudent at Pakistan Institute of Engineering & Applied Sciences (PIEAS)\r\nBahawalpur\r\nAccept:https://www.linkedin.com/comm/mynetwork/invite-accept/invitationId/7425836087819894784/sharedKey/ca77Howe/?inviterVanityName=yasir-majeed-yasir-majeed-33b0683a9&lipi=urn%3Ali%3Apage%3Aemail_email_m2m_invite_single_01%3BzA9%2B152vR9iVj4pksecAqA%3D%3D&midToken=AQHK3bGZwaboOQ&midSig=0Gc9ov1Lmggc81&trk=eml-email_m2m_invite_single_01-null-0-null&trkEmail=eml-email_m2m_invite_single_01-null-0-null-null-e4ee4r~mlc8cam2~t0-null-null&eid=e4ee4r-mlc8cam2-t0&otpToken=MWEwMDFkZTkxMzI4Y2RjNmIzMjQwNGVkNDExZWUzYjI4Y2M5ZDA0NDk5YTk4OTYxNzljNjAxNjk0YTVjNTVmN2ZmZGNkZmJiNTZmNWYxZDM3N2E0ZmUwNzVmNTdjNzZiODhiMjNiY2QyYmU2MzQ1Yzc5OTMzNiwxLDE%3D\r\nView profile:https://pk.linkedin.com/comm/in/yasir-majeed-yasir-majeed-33b0683a9?lipi=urn%3Ali%3Apage%3Aemail_email_m2m_invite_single_01%3BzA9%",
+    "labels": [
+      "UNREAD",
+      "CATEGORY_SOCIAL",
+      "INBOX"
+    ],
+    "snippet": "Yasir Majeed is waiting for your response \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f"
+  },
+  "processed": false,
+  "processing_result": null
+}

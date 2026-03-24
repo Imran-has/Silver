@@ -1,0 +1,26 @@
+{
+  "event_id": "gmail_watcher_20260209_105421_831f2d4d",
+  "event_type": "email_received",
+  "source": "gmail_watcher",
+  "timestamp": "2026-02-09T10:54:21.784321",
+  "priority": "medium",
+  "data": {
+    "message_id": "19c39337c1e23783",
+    "thread_id": "19c39335bf2edf9d",
+    "from": "Imran Hassan <imranhassankhanzada@gmail.com>",
+    "to": "Imran Hassan <imranhassankhanzada@gmail.com>",
+    "cc": "",
+    "subject": "",
+    "date": "Sat, 7 Feb 2026 22:43:20 +0500",
+    "body_preview": "Keyboard\r\n",
+    "labels": [
+      "UNREAD",
+      "IMPORTANT",
+      "SENT",
+      "INBOX"
+    ],
+    "snippet": "Keyboard"
+  },
+  "processed": false,
+  "processing_result": null
+}

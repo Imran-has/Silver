@@ -1,0 +1,26 @@
+{
+  "event_id": "gmail_watcher_20260209_105418_e27887f7",
+  "event_type": "email_received",
+  "source": "gmail_watcher",
+  "timestamp": "2026-02-09T10:54:18.937892",
+  "priority": "medium",
+  "data": {
+    "message_id": "19c3b69793e551c9",
+    "thread_id": "19c3b69793e551c9",
+    "from": "\"Freelancer.com\" <noreply@notifications.freelancer.com>",
+    "to": "imranhassankhanzada@gmail.com",
+    "cc": "",
+    "subject": "Imran, these PHP, Web Development, and HTML projects and contests might interest you",
+    "date": "Sat, 07 Feb 2026 23:01:33 -0500",
+    "body_preview": "\r\n\r\n(https://www.freelancer.com/)\r\n\r\nHi Imran,\r\n\r\nHere are the latest projects and contests matching your skills. Updating your profile and skills can make these recommendations even more relevant for you.\r\n\r\n========\r\nProjects\r\n========\r\n\r\nLanding Page Redesign\r\nBudget: $10 - $30 USD\r\nSkills: Graphic Design, HTML, PHP, UI / User Interface, User Experience Research, UX / User Experience, Visual Design, Web Design, Web Development, Website Design\r\nDescription:\r\nMy current landing page works, but it doesn\u2019t look as clean or cohesive as I\u2019d like. I\u2019m aiming for a modern, minimalistic refresh that immediately feels airy, balanced, and visually engaging\u2014without adding unnecessary g ...\r\n/projects/web-design/Minimalist-Landing-Page-Redesign-40211177.html?utm_campaign=latest_project_contest&utm_medium=email_notification&utm_source=project_url&utm_content=plain&ttref=Project_LPCNplain\r\n\r\nReplicate Page in GoHighLevel\r\nBudget: $7 - $21 USD\r\nSkills: CSS, Graphic Design, HTML, PHP, Web Design, We",
+    "labels": [
+      "UNREAD",
+      "IMPORTANT",
+      "CATEGORY_UPDATES",
+      "INBOX"
+    ],
+    "snippet": "Hi Imran, Here are the latest projects and contests matching your skills: PROJECT DESCRIPTION BUDGET Landing Page Redesign My current landing page works, but it doesn&#39;t look as clean or cohesive as"
+  },
+  "processed": false,
+  "processing_result": null
+}
